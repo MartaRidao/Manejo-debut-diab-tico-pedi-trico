@@ -1,2 +1,1 @@
-# Manejo-debut-diabetico-pediatrico
-Herramienta de manejo de un debut diabético en un paciente pediátrico, incluyendo protocolo de actuación y tratamiento personalizado.
+Herramienta de manejo de un debut diabético en un paciente pediátrico, incluyendo protocolo de actuación y tratamiento personalizado. Debe usarse siempre de acuerdo al protocolo vigente del centro y los criterios clínicos del facultativo responsable.
